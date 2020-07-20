@@ -2,7 +2,7 @@
 That's right, SkrPak includes a **gamemode switcher.** You can grab it [here](https://github.com/the3dbb/SkrPak/blob/master/skrpak-gamemode.sk).
 
 ## Commands
-- **/gm <gamemode (or reload)> [<player>]**: Changes either the executor or selected player's gamemode.
+- **/gm <gamemode (or reload)> [`<player>`]**: Changes either the executor or selected player's gamemode.
 - **/gms [`<player>`]**: Changes either the executor or selected player's gamemode to survival.
 - **/gmc [`<player>`]**: Changes either the executor or selected player's gamemode to creative.
 - **/gma [`<player>`]**: Changes either the executor or selected player's gamemode to adventure.
