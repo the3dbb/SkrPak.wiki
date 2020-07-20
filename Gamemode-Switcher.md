@@ -3,10 +3,10 @@ That's right, SkrPak includes a **gamemode switcher.** You can grab it [here](ht
 
 ## Commands
 - **/gm <gamemode (or reload)> [<player>]**: Changes either the executor or selected player's gamemode.
-- **/gms [<player>]**: Changes either the executor or selected player's gamemode to survival.
-- **/gmc [<player>]**: Changes either the executor or selected player's gamemode to creative.
-- **/gma [<player>]**: Changes either the executor or selected player's gamemode to adventure.
-- **/gmsp [<player>]**: Changes either the executor or selected player's gamemode to spectator.
+- **/gms [`<player>`]**: Changes either the executor or selected player's gamemode to survival.
+- **/gmc [`<player>`]**: Changes either the executor or selected player's gamemode to creative.
+- **/gma [`<player>`]**: Changes either the executor or selected player's gamemode to adventure.
+- **/gmsp [`<player>`]**: Changes either the executor or selected player's gamemode to spectator.
 
 ## Permissions
 For this skript, you're usually going to be using `skrpak.gm.<gamemode id>` or `skrpak.gm.<gamemode id>.other`.
